@@ -2,7 +2,7 @@
   {
     "date": "2026-08-15",
     "venue": "Sonic Ballroom",
-    "city": "KÃÂÃÂ¶ln",
+    "city": "KÃÂÃÂÃÂÃÂ¶ln",
     "country": "DE"
   },
   {
@@ -13,6 +13,12 @@
   },
   {
     "date": "2026-10-02",
+    "venue": "Bolleke",
+    "city": "Duisburg",
+    "country": "DE"
+  },
+  {
+    "date": "2026-12-10",
     "venue": "Bolleke",
     "city": "Duisburg",
     "country": "DE"
