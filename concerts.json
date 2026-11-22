@@ -28,5 +28,11 @@
     "venue": "Sonic Ballroom",
     "city": "Köln",
     "country": "DE"
+  },
+  {
+    "date": "2027-10-29",
+    "venue": "TBA",
+    "city": "Barcelona",
+    "country": "ES"
   }
 ]
